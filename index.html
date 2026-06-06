@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Gas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="pantalla-inicio" class="card">
+        <h1>Test Gas</h1>
+
+        <div class="grid-form">
+          <label>
+            Categoría
+            <select id="categoria"></select>
+          </label>
+
+          <label>
+            Bloque
+            <select id="bloque"></select>
+          </label>
+
+          <label>
+            Modo
+            <select id="modo">
+              <option value="practica">Práctica: en orden con solución</option>
+              <option value="examen">
+                Examen: aleatorio solución al final
+              </option>
+            </select>
+          </label>
+        </div>
+
+        <div class="acciones">
+          <button id="btn-empezar" class="btn principal">Empezar</button>
+          <button id="btn-falladas" class="btn peligro">
+            Repasar falladas
+          </button>
+          <button id="btn-vaciar-falladas" class="btn secundario">
+            Vaciar falladas
+          </button>
+        </div>
+
+        <div class="nota">
+          <strong>Bloques cargados:</strong>
+          <span id="resumen-bloques"></span>
+        </div>
+        <div class="nota">
+          <strong>Falladas guardadas:</strong>
+          <span id="resumen-falladas">0</span>
+        </div>
+        <div class="nota">
+          <strong>Anuladas excluidas:</strong> B-61, B-74 y C-95.
+        </div>
+      </section>
+
+      <section id="pantalla-test" class="card oculto">
+        <div class="barra-superior">
+          <button id="btn-salir" class="btn secundario">Volver al menú</button>
+          <div id="contador" class="contador"></div>
+        </div>
+
+        <div class="meta" id="meta-pregunta"></div>
+        <h2 id="pregunta"></h2>
+        <div id="respuestas" class="respuestas"></div>
+        <div id="mensaje" class="mensaje oculto"></div>
+
+        <div class="acciones test">
+          <button id="btn-siguiente" class="btn principal oculto">
+            Siguiente
+          </button>
+        </div>
+      </section>
+
+      <section id="pantalla-final" class="card oculto">
+        <h1>Resultado</h1>
+        <div id="resultado-final" class="resultado-final"></div>
+        <div id="revision" class="revision"></div>
+        <div class="acciones">
+          <button id="btn-repetir" class="btn principal">Volver al menú</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="b-001-025.js"></script>
+    <script src="b-026-050.js"></script>
+    <script src="b-051-077.js"></script>
+    <script src="c-001-025.js"></script>
+    <script src="c-026-050.js"></script>
+    <script src="c-051-075.js"></script>
+    <script src="c-076-100.js"></script>
+    <script src="c-101-125.js"></script>
+    <script src="c-126-150.js"></script>
+    <script src="c-151-175.js"></script>
+    <script src="c-176-200.js"></script>
+    <script src="c-201-225.js"></script>
+    <script src="c-226-250.js"></script>
+    <script src="c-251-275.js"></script>
+    <script src="c-276-283.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
