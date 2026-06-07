@@ -3,8 +3,7 @@ window.c126150 = [
     numero: 126,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "¿Dónde debe estar situada la llave de acometida?",
+    texto: "¿Dónde debe estar situada la llave de acometida?",
     respuestas: [
       "A pie de edificio y distante 2,5 metros de la red.",
       "Dentro de la comunidad, con accesibilidad de grado 3",
@@ -45,8 +44,7 @@ window.c126150 = [
     numero: 129,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "El gas natural a temperatura y presión ambiente es:",
+    texto: "El gas natural a temperatura y presión ambiente es:",
     respuestas: [
       "Tóxico",
       "Todas las respuestas de esta pregunta son correctas",
@@ -57,20 +55,7 @@ window.c126150 = [
   },
   {
     numero: 130,
-    grupo: "Categoria C",
-    tema: "C 126-150",
-    texto:
-      "¿A cuántos mm.c.a. equivale 1 bar?",
-    respuestas: [
-      "860 mm c.a.",
-      "100 mm c.a.",
-      "10.000 mm c.a.",
-      "1.000 mm c.a.",
-    ],
-    correcta: 2,
-  },
-  {
-    numero: 131,
+
     grupo: "Categoria C",
     tema: "C 126-150",
     texto:
@@ -82,6 +67,19 @@ window.c126150 = [
       "15 ºC y 1.013,25 mbar.",
     ],
     correcta: 1,
+  },
+  {
+    numero: 131,
+    grupo: "Categoria C",
+    tema: "C 126-150",
+    texto: "¿A cuántos mm.c.a. equivale 1 bar?",
+    respuestas: [
+      "860 mm c.a.",
+      "100 mm c.a.",
+      "10.000 mm c.a.",
+      "1.000 mm c.a.",
+    ],
+    correcta: 2,
   },
   {
     numero: 132,
@@ -101,8 +99,7 @@ window.c126150 = [
     numero: 133,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "¿Cuántas tuberías de gas puede alojar una vaina?",
+    texto: "¿Cuántas tuberías de gas puede alojar una vaina?",
     respuestas: [
       "Varias tuberías",
       "Ninguna ya que las tuberías de gas no pueden ir alojadas en vainas",
@@ -129,8 +126,7 @@ window.c126150 = [
     numero: 135,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "¿Que se entiende por local destinado a usos domésticos?",
+    texto: "¿Que se entiende por local destinado a usos domésticos?",
     respuestas: [
       "Es aquel que habitualmente concurren personas ajenas al mismo para recibir o desarrollar determinados servicios o actividades.",
       "Es aquel destinado a usos colectivos",
@@ -143,8 +139,7 @@ window.c126150 = [
     numero: 136,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "¿Dónde termina la instalación receptora individual?",
+    texto: "¿Dónde termina la instalación receptora individual?",
     respuestas: [
       "En el aparato.",
       "En la llave de conexión del aparato incluida ésta.",
@@ -227,8 +222,7 @@ window.c126150 = [
     numero: 142,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "Los conductos técnicos:",
+    texto: "Los conductos técnicos:",
     respuestas: [
       "Deben tener tanto en su parte inferior como en la superior aberturas con una sección libre de 100 cm² cada una y estar protegidas",
       "Deben tener una abertura en su parte superior de la azotea al menos 150 cm² de sección y otra en su parte inferior de al menos 150 cm² de sección, que comunique con el exterior o vestíbulo de entrada",
@@ -269,8 +263,7 @@ window.c126150 = [
     numero: 145,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "¿Que se entiende por dispositivo de seguridad de control de llama?",
+    texto: "¿Que se entiende por dispositivo de seguridad de control de llama?",
     respuestas: [
       "Dispositivo que mantiene el suministro de gas, y que lo interrumpe en caso de que se alcance en el local donde esté instalado el nivel de concentración de anhídrido carbónico",
       "Dispositivo que mantiene abierta la llegada del gas, y que lo interrumpe en caso de desaparecer la llama vigilada, en función de la señal de un elemento detector de llama",
@@ -297,8 +290,7 @@ window.c126150 = [
     numero: 147,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "¿Cómo actúa un detector de gas para gas natural?",
+    texto: "¿Cómo actúa un detector de gas para gas natural?",
     respuestas: [
       "Analiza la proporción entre el gas y el oxígeno",
       "Detecta las partes por millón de metano.",
@@ -311,8 +303,7 @@ window.c126150 = [
     numero: 148,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "Un detector de gas calibrado para un gas determinado:",
+    texto: "Un detector de gas calibrado para un gas determinado:",
     respuestas: [
       "Puede utilizarse para cualquier tipo de gas indistintamente.",
       "Puede ser utilizado para gases combustibles en general.",
@@ -325,8 +316,7 @@ window.c126150 = [
     numero: 149,
     grupo: "Categoria C",
     tema: "C 126-150",
-    texto:
-      "¿Para qué utilizamos el analizador de gases de la combustión?",
+    texto: "¿Para qué utilizamos el analizador de gases de la combustión?",
     respuestas: [
       "Para comprobar que el “CO” no diluido o corregido en aparatos con conducto de evacuación de los productos de la combustión y en vitrocerámicas, esté dentro de los valores establecidos.",
       "Para comprobar que los aparatos estén bien transformados en cuanto a caudal y potencia.",
@@ -348,5 +338,5 @@ window.c126150 = [
       "(%) tanto por ciento",
     ],
     correcta: 3,
-  }
+  },
 ];

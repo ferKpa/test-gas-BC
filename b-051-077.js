@@ -495,6 +495,6 @@ window.b051077 = [
       { id: "c", texto: "Solo se aplicará a tuberías que no sean de acero." },
       { id: "d", texto: "Se protegerán hasta 1,5 m de altura." },
     ],
-    correcta: "a",
+    correcta: "c",
   },
 ];

@@ -87,8 +87,7 @@ window.c176200 = [
     numero: 182,
     grupo: "Categoria C",
     tema: "C 176-200",
-    texto:
-      "¿Dónde se hará la prueba de combustión en una caldera de tipo B?",
+    texto: "¿Dónde se hará la prueba de combustión en una caldera de tipo B?",
     respuestas: [
       "Lo más cerca posible del aparato en la salida de gases.",
       "Obligatoriamente entre 15 y 40 cm del collarín.",
@@ -115,8 +114,7 @@ window.c176200 = [
     numero: 184,
     grupo: "Categoria C",
     tema: "C 176-200",
-    texto:
-      "¿Cómo debe ser el conducto de una salida de gases?",
+    texto: "¿Cómo debe ser el conducto de una salida de gases?",
     respuestas: [
       "Rígido, resistente y de porcelana.",
       "Espirometálico, semirrígido y capaz de soportar una temperatura de 100 ºC.",
@@ -143,8 +141,7 @@ window.c176200 = [
     numero: 186,
     grupo: "Categoria C",
     tema: "C 176-200",
-    texto:
-      "¿A qué se llama local como zona exterior?",
+    texto: "¿A qué se llama local como zona exterior?",
     respuestas: [
       "Local que dispone de una abertura permanente abierta, cuya superficie mínima sea de 2 m2 and cuyo borde superior esté a menos de 40 cm del techo.",
       "Local que dispone de una abertura permanente abierta, cuya superficie mínima sea de 1,5 m2 y cuyo borde superior esté a menos o igual de 50 cm del techo.",
@@ -157,8 +154,7 @@ window.c176200 = [
     numero: 187,
     grupo: "Categoria C",
     tema: "C 176-200",
-    texto:
-      "¿Cuánto debe salir un tubo de una caldera estanca del paramento?",
+    texto: "¿Cuánto debe salir un tubo de una caldera estanca del paramento?",
     respuestas: [
       "3 cm como mínimo.",
       "10 cm como máximo el tubo exterior.",
@@ -185,11 +181,12 @@ window.c176200 = [
     numero: 189,
     grupo: "Categoria C",
     tema: "C 176-200",
-    texto:
-      "¿A qué se llama ventilación rápida?",
+    texto: "¿A qué se llama ventilación rápida?",
     respuestas: [
       "Sólo una abertura permanente de 0,4 m2",
       "A una o dos aberturas practicables cuya superficie mínima total sea como mínima 0,4 m2 y que comunique con el exterior",
+      "Una abertura única de 1.5 m2",
+      "Una Ventana o una puerta que dé al exterior",
     ],
     correcta: 1,
   },
@@ -239,8 +236,7 @@ window.c176200 = [
     numero: 193,
     grupo: "Categoria C",
     tema: "C 176-200",
-    texto:
-      "Un aparato de cocción doméstico:",
+    texto: "Un aparato de cocción doméstico:",
     respuestas: [
       "Precisa conducto de evacuación.",
       "No precisa conducto de evacuación",
@@ -297,12 +293,7 @@ window.c176200 = [
     tema: "C 176-200",
     texto:
       "Un local dispone de la siguiente instalación de gas natural: Caldera estanca de 20 kW y Cocina eléctrica de 8 KW de potencia. ¿Qué sección de ventilación en el local necesitaría?",
-    respuestas: [
-      "100 cm2.",
-      "125 cm",
-      "No precisa ventilación.",
-      "70 cm2.",
-    ],
+    respuestas: ["100 cm2.", "125 cm", "No precisa ventilación.", "70 cm2."],
     correcta: 2,
   },
   {
@@ -337,8 +328,7 @@ window.c176200 = [
     numero: 200,
     grupo: "Categoria C",
     tema: "C 176-200",
-    texto:
-      "En qué aparatos se realiza el análisis de la combustión:",
+    texto: "En qué aparatos se realiza el análisis de la combustión:",
     respuestas: [
       "A las vitrocerámicas de fuegos cubiertos y generadores de aire caliente según UNE-EN 525",
       "Aparatos a gas de circuito abierto de tiro forzado y de circuito estanco conectados a conducto de evacuación",
@@ -346,5 +336,5 @@ window.c176200 = [
       "Todas las respuestas son correctas",
     ],
     correcta: 3,
-  }
+  },
 ];
