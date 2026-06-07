@@ -3,8 +3,7 @@ window.c151175 = [
     numero: 151,
     grupo: "Categoria C",
     tema: "C 151-175",
-    texto:
-      "Los conductos de evacuación de humos:",
+    texto: "Los conductos de evacuación de humos:",
     respuestas: [
       "No puede salir al exterior a través de muros, debiendo utilizar los huecos de la construcción, como ventanas o balcones.",
       "No son obligatorios para algunos aparatos, como los calentadores y calderas de potencia inferior a 8 KW.",
@@ -19,13 +18,8 @@ window.c151175 = [
     tema: "C 151-175",
     texto:
       "La longitud de un flexible de seguridad para un aparato móvil de cocción debe ser la mínima necesaria, y en ningún caso superior a:",
-    respuestas: [
-      "0,75 ó 1 m",
-      "0,15 ó 0,60 m",
-      "1,50 m",
-      "3 ó 4 m",
-    ],
-    correcta: 0,
+    respuestas: ["0,75 ó 1 m", "0,15 ó 0,60 m", "1,50 m", "3 ó 4 m"],
+    correcta: 2,
   },
   {
     numero: 153,
@@ -59,8 +53,7 @@ window.c151175 = [
     numero: 155,
     grupo: "Categoria C",
     tema: "C 151-175",
-    texto:
-      "Una caldera estanca situada por debajo de un primer sótano:",
+    texto: "Una caldera estanca situada por debajo de un primer sótano:",
     respuestas: [
       "No puede instalarse nunca.",
       "Es el único aparato que se puede instalar por ser estanco.",
@@ -75,12 +68,7 @@ window.c151175 = [
     tema: "C 151-175",
     texto:
       "¿Qué distancia mínima de separación debe haber entre el extremo final del conducto de evacuación de un calentador a cualquier orificio permanente de ventilación de aire del propio local o de los adyacentes?",
-    respuestas: [
-      "10 cm.",
-      "20 cm.",
-      "30 cm.",
-      "40 cm.",
-    ],
+    respuestas: ["10 cm.", "20 cm.", "30 cm.", "40 cm."],
     correcta: 3,
   },
   {
@@ -131,12 +119,7 @@ window.c151175 = [
     tema: "C 151-175",
     texto:
       "Un local equipado sólo con una cocina con horno incorporado, ¿qué sección de abertura mínima debe tener la ventilación directamente al exterior?:",
-    respuestas: [
-      "30 cm2",
-      "45 cm2",
-      "80 cm2",
-      "125 cm2.",
-    ],
+    respuestas: ["30 cm2", "45 cm2", "80 cm2", "125 cm2."],
     correcta: 3,
   },
   {
@@ -145,20 +128,14 @@ window.c151175 = [
     tema: "C 151-175",
     texto:
       "¿Qué longitud máxima puede tener una tubería flexible de gas que conecta a un aparato móvil de calefacción?",
-    respuestas: [
-      "1,50 m",
-      "1,75 m",
-      "0,60 m.",
-      "1,25 m.",
-    ],
+    respuestas: ["1,50 m", "1,75 m", "0,60 m.", "1,25 m."],
     correcta: 2,
   },
   {
     numero: 162,
     grupo: "Categoria C",
     tema: "C 151-175",
-    texto:
-      "Un aparato de circuito estanco:",
+    texto: "Un aparato de circuito estanco:",
     respuestas: [
       "Puede ser instalado en cualquier local, mientras exista orificio de entrada de aire para su combustión",
       "Puede ser instalado en cualquier local.",
@@ -241,8 +218,7 @@ window.c151175 = [
     numero: 168,
     grupo: "Categoria C",
     tema: "C 151-175",
-    texto:
-      "Los patios de ventilación:",
+    texto: "Los patios de ventilación:",
     respuestas: [
       "Son los que utilizan extractores mecánicos de aire.",
       "Son los espacios situados en el interior del volumen de la edificación, en comunicación directa con el exterior, utilizados para la ventilación de locales que contienen aparatos de gas.",
@@ -255,8 +231,7 @@ window.c151175 = [
     numero: 169,
     grupo: "Categoria C",
     tema: "C 151-175",
-    texto:
-      "Se consideran aparatos fijos:",
+    texto: "Se consideran aparatos fijos:",
     respuestas: [
       "Calderas de calefacción y/o de producción de A.C.S",
       "Todos los conectados a un conducto de evacuación",
@@ -269,8 +244,7 @@ window.c151175 = [
     numero: 170,
     grupo: "Categoria C",
     tema: "C 151-175",
-    texto:
-      "Una caldera estanca:",
+    texto: "Una caldera estanca:",
     respuestas: [
       "No se podrá instalar si no se aumenta la entrada de aire un 20%.",
       "Sólo se puede instalar en locales considerados como abiertos",
@@ -283,8 +257,7 @@ window.c151175 = [
     numero: 171,
     grupo: "Categoria C",
     tema: "C 151-175",
-    texto:
-      "Los aparatos de circuito estanco:",
+    texto: "Los aparatos de circuito estanco:",
     respuestas: [
       "No pueden instalarse en aseos.",
       "Requieren un local con volumen mínimo de 8 m³ entre 6 y 8 m³ aumentando un 20% la entrada de aire.",
@@ -299,12 +272,7 @@ window.c151175 = [
     tema: "C 151-175",
     texto:
       "¿A qué distancia mínima del suelo puede estar el borde inferior de una rejilla de ventilación de salida superior de un local con aparatos de cocción?:",
-    respuestas: [
-      "1,50 m",
-      "1 m",
-      "1,80 m",
-      "1,25 m",
-    ],
+    respuestas: ["1,50 m", "1 m", "1,80 m", "1,25 m"],
     correcta: 2,
   },
   {
@@ -348,5 +316,5 @@ window.c151175 = [
       "Cocinas y hornos domésticos.",
     ],
     correcta: 1,
-  }
+  },
 ];
