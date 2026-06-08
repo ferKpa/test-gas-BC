@@ -188,7 +188,6 @@ window.c176200 = [
       "Una abertura única de 1.5 m2",
       "Una Ventana o una puerta que dé al exterior",
     ],
-
     correcta: 1,
   },
   {

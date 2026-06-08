@@ -5,7 +5,7 @@ Cómo usar:
 2. Abre index.html con Live Server o directamente en el navegador.
 
 Reglas incluidas:
-- Categorías A, B y C.
+- Categorías B y C.
 - Selección por bloque, categoría completa o todas las categorías.
 - Modo práctica: preguntas en orden original y resultado inmediato.
 - Modo examen: preguntas aleatorias y resultado al final.

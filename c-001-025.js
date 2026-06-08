@@ -5,7 +5,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "Una caldera mural que tenga una potencia de 25.800 kcal/h le corresponde en kW:",
-    respuestas: ["10", "15", "20", "30"],
+    respuestas: [
+      "10",
+      "15",
+      "20",
+      "30",
+    ],
     correcta: 3,
   },
   {
@@ -14,14 +19,20 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "¿Cuál de las siguientes es una unidad válida para expresar el poder calorífico inferior de un gas combustible?",
-    respuestas: ["Kcal/h", "kWh/kg", "kW/kg", "Ninguna de las anteriores."],
+    respuestas: [
+      "Kcal/h",
+      "kWh/kg",
+      "kW/kg",
+      "Ninguna de las anteriores.",
+    ],
     correcta: 1,
   },
   {
     numero: 3,
     grupo: "Categoria C",
     tema: "C 001-025",
-    texto: "¿Cuál es el área de un círculo de 1,3 cm de diámetro?",
+    texto:
+      "¿Cuál es el área de un círculo de 1,3 cm de diámetro?",
     respuestas: [
       "1,13 cm2",
       "1,33 cm2",
@@ -34,7 +45,8 @@ window.c001025 = [
     numero: 4,
     grupo: "Categoria C",
     tema: "C 001-025",
-    texto: "Se define potencia como:",
+    texto:
+      "Se define potencia como:",
     respuestas: [
       "La cantidad de trabajo que se realiza por unidad de tiempo.",
       "La cantidad de trabajo que se realiza por unidad de superficie.",
@@ -61,7 +73,8 @@ window.c001025 = [
     numero: 6,
     grupo: "Categoria C",
     tema: "C 001-025",
-    texto: "Indicar la respuesta que es cierta:",
+    texto:
+      "Indicar la respuesta que es cierta:",
     respuestas: [
       "El Poder Calorífico Superior (PCS) es el calor que desprende un kg de gas combustible.",
       "El Poder Calorífico Inferior (PCI) es la mitad del PCS.",
@@ -76,7 +89,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "Instalador de gas es persona física que cumple los requisitos establecidos en la:",
-    respuestas: ["ITC-ICG 01", "ITC-ICG 03", "ITC-ICG 07", "ITC-ICG 09"],
+    respuestas: [
+      "ITC-ICG 01",
+      "ITC-ICG 03",
+      "ITC-ICG 07",
+      "ITC-ICG 09",
+    ],
     correcta: 3,
   },
   {
@@ -113,7 +131,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "Una empresa instaladora de gas según el RD 919/2006 ¿Qué período de tiempo debe garantizar las deficiencias atribuidas a una mala ejecución de las operaciones que les hayan sido encomendadas, así como de las consecuencias que de ellas se deriven?",
-    respuestas: ["1 año.", "2 años.", "5 años.", "4 años."],
+    respuestas: [
+      "1 año.",
+      "2 años.",
+      "5 años.",
+      "4 años.",
+    ],
     correcta: 3,
   },
   {
@@ -150,7 +173,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "Según el Real Decreto 919/2006 de 28 de julio, cuando se produzca un accidente que ocasione daños importantes o víctimas, el suministrador deberá notificarlo lo más pronto posible y no más de 24 horas al órgano competente de la Comunidad Autónoma, remitiendo posteriormente un informe del mismo en un plazo máximo de:",
-    respuestas: ["3 días.", "5 días.", "7 días.", "15 días."],
+    respuestas: [
+      "3 días.",
+      "5 días.",
+      "7 días.",
+      "15 días.",
+    ],
     correcta: 2,
   },
   {
@@ -159,7 +187,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "¿Hasta qué potencia útil podrá un servicio técnico de asistencia de fabricante, sin un sistema de calidad, hacer la puesta en marcha de un aparato de gas tipo B?:",
-    respuestas: ["24,4 kW.", "30,4 kW.", "50,4 kW.", "70,4 kW."],
+    respuestas: [
+      "24,4 kW.",
+      "30,4 kW.",
+      "50,4 kW.",
+      "70,4 kW.",
+    ],
     correcta: 0,
   },
   {
@@ -210,7 +243,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "Según la norma UNE 60670 dos locales se consideran como uno solo, a efectos de condiciones de instalación de aparatos a gas y diseño de ventilación, si se comunican entre sí mediante una o varias aberturas permanentes, cuya superficie libre total sea como mínimo de:",
-    respuestas: ["1 m².", "1,5 m².", "2 m².", "2,5 m²."],
+    respuestas: [
+      "1 m².",
+      "1,5 m².",
+      "2 m².",
+      "2,5 m².",
+    ],
     correcta: 1,
   },
   {
@@ -247,7 +285,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "En los locales que contienen aparatos de circuito abierto no conducidos que no son de calefacción, debe de disponer de un sistema de extracción mecánica de aire que garantice la renovación continua de aire y que disponga de un sistema de corte de gas por fallos del sistema de ventilación, cuando el consumo calorífico total es superior a:",
-    respuestas: ["10 kW", "20 kW", "30 kW", "40 kW"],
+    respuestas: [
+      "10 kW",
+      "20 kW",
+      "30 kW",
+      "40 kW",
+    ],
     correcta: 2,
   },
   {
@@ -256,7 +299,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "En una cocina cuyo consumo total de los aparatos de gas no conducidos es de 20 kW, ¿cuál es el volumen bruto mínimo en m³?",
-    respuestas: ["8 m³.", "12 m³.", "20 m³.", "25 m³."],
+    respuestas: [
+      "8 m³.",
+      "12 m³.",
+      "20 m³.",
+      "25 m³.",
+    ],
     correcta: 1,
   },
   {
@@ -265,7 +313,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "Según la norma UNE 60670, se entiende por ventilación rápida la que se realiza a través de una o dos aberturas, cuya superficie total practicable en el mismo local (puerta o ventana) y que comunique directamente al exterior o a un patio de ventilación sea como mínimo de:",
-    respuestas: ["1,2 m².", "0,2 m².", "0,3 m².", "0,4 m²."],
+    respuestas: [
+      "1,2 m².",
+      "0,2 m².",
+      "0,3 m².",
+      "0,4 m².",
+    ],
     correcta: 3,
   },
   {
@@ -288,7 +341,12 @@ window.c001025 = [
     tema: "C 001-025",
     texto:
       "Según la norma UNE 60670, los patios de ventilación en edificios de nueva construcción deben de tener una superficie mínima en planta de:",
-    respuestas: ["2 m².", "3 m².", "4 m².", "5 m²."],
+    respuestas: [
+      "2 m².",
+      "3 m².",
+      "4 m².",
+      "5 m².",
+    ],
     correcta: 1,
-  },
+  }
 ];
