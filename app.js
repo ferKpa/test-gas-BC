@@ -1,4 +1,9 @@
 const BLOQUES = {
+  A: [
+    { id: "a001025", nombre: "A 001-025", datos: window.a001025 || [] },
+    { id: "a026050", nombre: "A 026-050", datos: window.a026050 || [] },
+    { id: "a051077", nombre: "A 051-077", datos: window.a051077 || [] },
+  ],
   B: [
     { id: "b001025", nombre: "B 001-025", datos: window.b001025 || [] },
     { id: "b026050", nombre: "B 026-050", datos: window.b026050 || [] },
@@ -17,7 +22,7 @@ const BLOQUES = {
     { id: "c226250", nombre: "C 226-250", datos: window.c226250 || [] },
     { id: "c251275", nombre: "C 251-275", datos: window.c251275 || [] },
     { id: "c276283", nombre: "C 276-283", datos: window.c276283 || [] },
-  ],
+  ]
 };
 
 const ANULADAS = new Set(["B-61", "B-74", "C-95"]);
@@ -46,24 +51,15 @@ function normalizarPregunta(p) {
   if (typeof correcta === "number") correcta = letras[correcta];
   if (correcta === undefined || correcta === null) correcta = "";
 
-  return {
-    ...p,
-    categoria,
-    key,
-    respuestas,
-    correcta: String(correcta).toLowerCase(),
-  };
+  return { ...p, categoria, key, respuestas, correcta: String(correcta).toLowerCase() };
 }
 
 function obtenerCategoria(p) {
   const grupo = String(p.grupo || "").toUpperCase();
-  if (grupo.includes("CATEGORIA B") || grupo.includes("CATEGORÍA B"))
-    return "B";
-  if (grupo.includes("CATEGORIA C") || grupo.includes("CATEGORÍA C"))
-    return "C";
-  const tema = String(p.tema || "")
-    .trim()
-    .toUpperCase();
+  if (grupo.includes("CATEGORIA A") || grupo.includes("CATEGORÍA A")) return "A";
+  if (grupo.includes("CATEGORIA B") || grupo.includes("CATEGORÍA B")) return "B";
+  if (grupo.includes("CATEGORIA C") || grupo.includes("CATEGORÍA C")) return "C";
+  const tema = String(p.tema || "").trim().toUpperCase();
   return tema.charAt(0) || "?";
 }
 
@@ -85,11 +81,10 @@ function cargarInicio() {
   const categoria = $("categoria");
   categoria.innerHTML = "";
 
-  ["B", "C", "TODO"].forEach((cat) => {
+  ["A", "B", "C", "TODO"].forEach((cat) => {
     const option = document.createElement("option");
     option.value = cat;
-    option.textContent =
-      cat === "TODO" ? "Todas las categorías" : `Categoría ${cat}`;
+    option.textContent = cat === "TODO" ? "Todas las categorías" : `Categoría ${cat}`;
     categoria.appendChild(option);
   });
 
@@ -123,22 +118,15 @@ function cargarBloques() {
 
   bloque.disabled = false;
   const bloques = BLOQUES[cat] || [];
-  const conPreguntas = bloques
-    .map((b) => ({
-      ...b,
-      validas: b.datos.map(normalizarPregunta).filter((p) => !esAnulada(p)),
-    }))
-    .filter((b) => b.validas.length > 0);
+  const conPreguntas = bloques.map((b) => ({
+    ...b,
+    validas: b.datos.map(normalizarPregunta).filter((p) => !esAnulada(p))
+  })).filter((b) => b.validas.length > 0);
 
-  const totalCategoria = conPreguntas.reduce(
-    (acc, b) => acc + b.validas.length,
-    0,
-  );
+  const totalCategoria = conPreguntas.reduce((acc, b) => acc + b.validas.length, 0);
   const optionTodo = document.createElement("option");
   optionTodo.value = "todo";
-  optionTodo.textContent = conPreguntas.length
-    ? `Todos los bloques (${totalCategoria} preguntas)`
-    : "Sin bloques cargados";
+  optionTodo.textContent = conPreguntas.length ? `Todos los bloques (${totalCategoria} preguntas)` : "Sin bloques cargados";
   bloque.appendChild(optionTodo);
 
   conPreguntas.forEach((b) => {
@@ -152,14 +140,11 @@ function cargarBloques() {
 }
 
 function pintarResumenBloques() {
-  const resumen = ["A", "B", "C"]
-    .map((cat) => {
-      const total = bancoPreguntas.filter((p) => p.categoria === cat).length;
-      return `Categoría ${cat}: ${total}`;
-    })
-    .join(" · ");
-  $("resumen-bloques").textContent =
-    `${resumen} · Total: ${bancoPreguntas.length}`;
+  const resumen = ["A", "B", "C"].map((cat) => {
+    const total = bancoPreguntas.filter((p) => p.categoria === cat).length;
+    return `Categoría ${cat}: ${total}`;
+  }).join(" · ");
+  $("resumen-bloques").textContent = `${resumen} · Total: ${bancoPreguntas.length}`;
 }
 
 function empezar() {
@@ -172,10 +157,9 @@ function empezar() {
     preguntasSesion = [...bancoPreguntas];
   } else {
     const bloques = BLOQUES[cat] || [];
-    const elegidos =
-      bloqueSeleccionado === "todo"
-        ? bloques
-        : bloques.filter((b) => b.id === bloqueSeleccionado);
+    const elegidos = bloqueSeleccionado === "todo"
+      ? bloques
+      : bloques.filter((b) => b.id === bloqueSeleccionado);
 
     preguntasSesion = elegidos
       .flatMap((b) => b.datos)
@@ -233,16 +217,13 @@ function mostrarPregunta() {
   respondida = false;
   const p = preguntasSesion[indiceActual];
 
-  $("contador").textContent =
-    `Pregunta ${indiceActual + 1} de ${preguntasSesion.length}`;
-  $("meta-pregunta").textContent =
-    `${p.grupo} · Ref ${p.numero} · ${p.tema}${sesionFalladas ? " · Repaso falladas" : ""}`;
+  $("contador").textContent = `Pregunta ${indiceActual + 1} de ${preguntasSesion.length}`;
+  $("meta-pregunta").textContent = `${p.grupo} · Ref ${p.numero} · ${p.tema}${sesionFalladas ? " · Repaso falladas" : ""}`;
   $("pregunta").innerHTML = p.texto;
   $("mensaje").className = "mensaje oculto";
   $("mensaje").textContent = "";
   $("btn-siguiente").classList.add("oculto");
-  $("btn-siguiente").textContent =
-    indiceActual === preguntasSesion.length - 1 ? "Finalizar" : "Siguiente";
+  $("btn-siguiente").textContent = indiceActual === preguntasSesion.length - 1 ? "Finalizar" : "Siguiente";
 
   const cont = $("respuestas");
   cont.innerHTML = "";
@@ -264,7 +245,7 @@ function seleccionarRespuesta(idRespuesta, boton) {
   respuestasUsuario[indiceActual] = idRespuesta;
 
   const botones = [...document.querySelectorAll(".respuesta")];
-  botones.forEach((b) => (b.disabled = true));
+  botones.forEach((b) => b.disabled = true);
 
   const acertada = idRespuesta === p.correcta;
 
@@ -274,17 +255,13 @@ function seleccionarRespuesta(idRespuesta, boton) {
     botones.forEach((b, i) => {
       const id = String(p.respuestas[i].id).toLowerCase();
       if (id === p.correcta) b.classList.add("correcta");
-      if (id === idRespuesta && idRespuesta !== p.correcta)
-        b.classList.add("fallada");
+      if (id === idRespuesta && idRespuesta !== p.correcta) b.classList.add("fallada");
     });
 
     if (acertada) {
       mostrarMensaje("Correcto", "ok");
     } else {
-      mostrarMensaje(
-        `Incorrecto. Correcta: ${String(p.correcta).toUpperCase()}`,
-        "ko",
-      );
+      mostrarMensaje(`Incorrecto. Correcta: ${String(p.correcta).toUpperCase()}`, "ko");
     }
   } else {
     boton.classList.add("seleccionada");
@@ -378,9 +355,7 @@ function vaciarFalladas() {
 }
 
 function actualizarResumenFalladas() {
-  const falladasValidas = obtenerFalladas().filter((key) =>
-    bancoPreguntas.some((p) => p.key === key),
-  );
+  const falladasValidas = obtenerFalladas().filter((key) => bancoPreguntas.some((p) => p.key === key));
   localStorage.setItem(STORAGE_FALLADAS, JSON.stringify(falladasValidas));
   $("resumen-falladas").textContent = falladasValidas.length;
   $("btn-falladas").disabled = falladasValidas.length === 0;

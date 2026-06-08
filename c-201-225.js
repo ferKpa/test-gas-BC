@@ -11,7 +11,7 @@ window.c201225 = [
       "Puertas y ventanas abiertas y la campana apagada",
       "Puertas y ventanas abiertas y la campana encendida",
     ],
-    correcta: 0,
+    correcta: 1,
   },
   {
     numero: 202,
@@ -45,8 +45,7 @@ window.c201225 = [
     numero: 204,
     grupo: "Categoria C",
     tema: "C 201-225",
-    texto:
-      "Se considera anomalía secundaria:",
+    texto: "Se considera anomalía secundaria:",
     respuestas: [
       "Tuberías flexibles de elastómero que carecen de identificación",
       "Llaves de corte no accesibles",
@@ -157,8 +156,7 @@ window.c201225 = [
     numero: 212,
     grupo: "Categoria C",
     tema: "C 201-225",
-    texto:
-      "La comprobación del revoco (TIRO) se debe realizar:",
+    texto: "La comprobación del revoco (TIRO) se debe realizar:",
     respuestas: [
       "Cuando existen aparatos de tipo B de tiro natural",
       "Cuando existan aparatos de tipo B y vitrocerámicas a gas (tipo A)",
@@ -255,8 +253,7 @@ window.c201225 = [
     numero: 219,
     grupo: "Categoria C",
     tema: "C 201-225",
-    texto:
-      "¿Cómo debe realizarse la prueba de combustión?",
+    texto: "¿Cómo debe realizarse la prueba de combustión?",
     respuestas: [
       "Con los aparatos a mínima potencia y con la carcasa del aparato preferentemente desmontada",
       "Con los aparatos a máxima potencia y con la carcasa del aparato preferentemente montada",
@@ -269,8 +266,7 @@ window.c201225 = [
     numero: 220,
     grupo: "Categoria C",
     tema: "C 201-225",
-    texto:
-      "¿Cómo se realiza la prueba de CO en ambiente?",
+    texto: "¿Cómo se realiza la prueba de CO en ambiente?",
     respuestas: [
       "Si el local tiene varios aparatos a gas conectados a conducto de evacuación o encimera vitrocerámica, la comprobación se realizará conjuntamente, con funcionamiento simultáneo de todos los aparatos.",
       "Si el local tiene varios aparatos a gas conectados a conducto de evacuación o encimera vitrocerámica, la comprobación se realizará por cada aparato instalado y por separado",
@@ -297,8 +293,7 @@ window.c201225 = [
     numero: 222,
     grupo: "Categoria C",
     tema: "C 201-225",
-    texto:
-      "¿Cómo comprobaremos la combustión de un calentador de ACS?",
+    texto: "¿Cómo comprobaremos la combustión de un calentador de ACS?",
     respuestas: [
       "En su potencia mínima y esperando un tiempo entre 4 y 5 minutos",
       "En su potencia máxima y esperando un tiempo de 2 minutos",
@@ -348,5 +343,5 @@ window.c201225 = [
       "Con los fuegos al mínimo",
     ],
     correcta: 1,
-  }
+  },
 ];

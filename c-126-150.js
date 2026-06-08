@@ -55,7 +55,6 @@ window.c126150 = [
   },
   {
     numero: 130,
-
     grupo: "Categoria C",
     tema: "C 126-150",
     texto:
@@ -70,6 +69,7 @@ window.c126150 = [
   },
   {
     numero: 131,
+
     grupo: "Categoria C",
     tema: "C 126-150",
     texto: "¿A cuántos mm.c.a. equivale 1 bar?",
